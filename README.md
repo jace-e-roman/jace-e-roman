@@ -10,11 +10,11 @@ Software and applied machine learning. Temple University, Health Professions maj
 
 | Project | What it does | Result | Built with |
 |---|---|---|---|
-| [**AEGIS**](https://github.com/z5rcnws7bz-eng/aegis) | Tests whether AI agents can be trusted with incomplete or conflicting records | 40.5% → 67.0% correct on 200 held-out synthetic scenarios | Python, Z3, FastAPI |
-| [**HemoDyn-AI**](https://github.com/z5rcnws7bz-eng/HemoDyn-Ai-v2) | Predicts blood flow in narrowed arteries | 25.8% lower velocity error than the physics formula alone, on an unseen artery shape | Python, scikit-learn, SimVascular |
-| [**ClinTox**](https://github.com/z5rcnws7bz-eng/Ai-Drug-Discovery-ClinTox) | Checks how far a drug-toxicity benchmark can be trusted | Found 19 molecules with conflicting labels among 1,484 records | Python, XGBoost, PyTorch Geometric |
-| [**Generator's Handwriting**](https://github.com/z5rcnws7bz-eng/reading-the-generators-handwriting) | Detects fraud in card data written by a language model | 0.951 cross-validated AUC on 699,960 transactions | Python, LightGBM |
-| [**Temple BEI Hub**](https://github.com/z5rcnws7bz-eng/temple-bei-V2) | Volunteer hours, shifts and news for a student chapter I co-founded | [Live site](https://temple-bei-v2.vercel.app) | React, Cloudflare Workers, SQL |
+| [**AEGIS**](https://github.com/jace-e-roman/aegis) | Tests whether AI agents can be trusted with incomplete or conflicting records | 40.5% → 67.0% correct on 200 held-out synthetic scenarios | Python, Z3, FastAPI |
+| [**HemoDyn-AI**](https://github.com/jace-e-roman/HemoDyn-Ai-v2) | Predicts blood flow in narrowed arteries | 25.8% lower velocity error than the physics formula alone, on an unseen artery shape | Python, scikit-learn, SimVascular |
+| [**ClinTox**](https://github.com/jace-e-roman/Ai-Drug-Discovery-ClinTox) | Checks how far a drug-toxicity benchmark can be trusted | Found 19 molecules with conflicting labels among 1,484 records | Python, XGBoost, PyTorch Geometric |
+| [**Generator's Handwriting**](https://github.com/jace-e-roman/reading-the-generators-handwriting) | Detects fraud in card data written by a language model | 0.951 cross-validated AUC on 699,960 transactions | Python, LightGBM |
+| [**Temple BEI Hub**](https://github.com/jace-e-roman/temple-bei-V2) | Volunteer hours, shifts and news for a student chapter I co-founded | [Live site](https://temple-bei-v2.vercel.app) | React, Cloudflare Workers, SQL |
 
 ## Open source
 
