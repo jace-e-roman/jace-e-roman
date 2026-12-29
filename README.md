@@ -10,4 +10,4 @@ For [HemoDyn-AI v2](https://github.com/z5rcnws7bz-eng/HemoDyn-Ai-v2), I used Sim
 
 I also founded [qevora](https://qevora.dev/), where I’m building a Mac app that brings sources, code, and writing into one research workspace. At Temple, I co-founded the Brain Exercise Initiative chapter, which brings guided reading and math exercises to older adults.
 
-I’m interested in applied AI, computational medicine, and defense research. You can see more of my work on my [portfolio](https://z5rcnws7bz-eng.github.io/jace-portfolio/), find me on [LinkedIn](https://www.linkedin.com/in/jace-e-roman-707403344/), or [send me an email](mailto:jace.roman@temple.edu).
+I’m interested in applied AI, computational medicine, and defense research. You can see more of my work on my [portfolio](https://jace.qevora.dev/), find me on [LinkedIn](https://www.linkedin.com/in/jace-e-roman-707403344/), or [send me an email](mailto:jace.roman@temple.edu).
