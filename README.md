@@ -1,13 +1,28 @@
-Hi, I’m Jace E. Roman. I study Health Professions at Temple University and build software for computational research.
+# Jace E. Roman
 
-A few projects I’m excited about right now are AEGIS, HemoDyn-AI v2, and ClinToxDiscovery.
+Software and applied machine learning. Temple University, Health Professions major with an Applied AI minor, class of May 2028.
 
-I built [AEGIS](https://github.com/z5rcnws7bz-eng/aegis) to test how reliably AI agents can verify records that are incomplete, conflict with each other, or change over time. In 200 held-out synthetic, noncombat wartime scenarios, giving agents structured evidence improved overall correctness from 40.5% to 67.0%. [Read the preprint.](https://doi.org/10.5281/zenodo.25221454)
+**Looking for 2027 software and machine-learning internships.**
 
-For [HemoDyn-AI v2](https://github.com/z5rcnws7bz-eng/HemoDyn-Ai-v2), I used SimVascular to model blood flow through narrowed arteries. On a simulated artery held out of training, the physics-guided model reduced axial velocity prediction error by about 26%. I presented this work at Temple’s undergraduate research symposium. [Read the preprint.](https://doi.org/10.5281/zenodo.24612716)
+[Portfolio](https://jace.qevora.dev/) · [LinkedIn](https://www.linkedin.com/in/jace-e-roman-707403344/) · [Email](mailto:jace.roman@temple.edu)
 
-[ClinToxDiscovery](https://github.com/z5rcnws7bz-eng/Ai-Drug-Discovery-ClinTox) started with a data audit. In 1,484 ClinTox records, I found 19 molecular structures with conflicting toxicity labels. I then compared four models to see how data curation, chemical splits, and repeated training changed their scores. [Read the manuscript.](https://github.com/z5rcnws7bz-eng/Ai-Drug-Discovery-ClinTox/blob/main/paper/ClinTox_Reliability_Manuscript.pdf)
+## Projects
 
-I also founded [qevora](https://qevora.dev/), where I’m building a Mac app that brings sources, code, and writing into one research workspace. At Temple, I co-founded the Brain Exercise Initiative chapter, which brings guided reading and math exercises to older adults.
+| Project | What it does | Result | Built with |
+|---|---|---|---|
+| [**AEGIS**](https://github.com/z5rcnws7bz-eng/aegis) | Tests whether AI agents can be trusted with incomplete or conflicting records | 40.5% → 67.0% correct on 200 held-out synthetic scenarios | Python, Z3, FastAPI |
+| [**HemoDyn-AI**](https://github.com/z5rcnws7bz-eng/HemoDyn-Ai-v2) | Predicts blood flow in narrowed arteries | 25.8% lower velocity error than the physics formula alone, on an unseen artery shape | Python, scikit-learn, SimVascular |
+| [**ClinTox**](https://github.com/z5rcnws7bz-eng/Ai-Drug-Discovery-ClinTox) | Checks how far a drug-toxicity benchmark can be trusted | Found 19 molecules with conflicting labels among 1,484 records | Python, XGBoost, PyTorch Geometric |
+| [**Generator's Handwriting**](https://github.com/z5rcnws7bz-eng/reading-the-generators-handwriting) | Detects fraud in card data written by a language model | 0.951 cross-validated AUC on 699,960 transactions | Python, LightGBM |
+| [**Temple BEI Hub**](https://github.com/z5rcnws7bz-eng/temple-bei-V2) | Volunteer hours, shifts and news for a student chapter I co-founded | [Live site](https://temple-bei-v2.vercel.app) | React, Cloudflare Workers, SQL |
 
-I’m interested in applied AI, computational medicine, and defense research. You can see more of my work on my [portfolio](https://jace.qevora.dev/), find me on [LinkedIn](https://www.linkedin.com/in/jace-e-roman-707403344/), or [send me an email](mailto:jace.roman@temple.edu).
+## Open source
+
+Two open pull requests to [svMultiPhysics](https://github.com/SimVascular/svMultiPhysics), SimVascular's C++ simulation engine:
+- [#906](https://github.com/SimVascular/svMultiPhysics/pull/906): use one PETSc options file across equations, and report conflicts
+- [#907](https://github.com/SimVascular/svMultiPhysics/pull/907): compare both fiber directions in the active ventricle test
+
+## Also
+
+- Preprints: [AEGIS](https://doi.org/10.5281/zenodo.25221454) and [HemoDyn-AI](https://doi.org/10.5281/zenodo.24612716)
+- Founder of [qevora](https://qevora.dev/), where I'm building a research app for Mac in Swift
