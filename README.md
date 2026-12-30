@@ -12,7 +12,7 @@ Temple University · Health Professions major, Applied AI minor · May 2028
 
 | Project | What it does | Result | Built with |
 |---|---|---|---|
-| [**BEI Go**](https://github.com/jace-e-roman/bei-go) | iPhone app with brain exercises for older adults | VoiceOver, Siri shortcuts and on-device progress | Swift, SwiftUI, App Intents |
+| [**Windowlight**](https://github.com/jace-e-roman/windowlight-demo) | iPhone and iPad app with four short activities that light up rooms in a house | VoiceOver, Siri shortcuts and on-device progress | Swift, SwiftUI, App Intents |
 | [**qevora Studio**](https://jace.qevora.dev/projects/qevora-studio.html) | Native Mac research workspace | Live Python notebooks alongside sources and citations | Swift, SwiftUI, Python |
 | [**AEGIS**](https://github.com/jace-e-roman/aegis) | Tests whether AI agents can be trusted with incomplete or conflicting records | 40.5% → 67.0% correct on 200 held-out synthetic scenarios | Python, Z3, FastAPI |
 | [**HemoDyn-AI**](https://github.com/jace-e-roman/HemoDyn-Ai-v2) | Predicts blood flow in narrowed arteries | 25.8% lower velocity error than the physics formula alone, on an unseen artery shape | Python, scikit-learn, SimVascular |
